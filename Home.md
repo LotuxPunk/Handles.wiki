@@ -1,7 +1,5 @@
 # Welcome to the Handles wiki!
 
-***
-
 For this example we will take this situation :
 ![](https://lejournaldejemeppe.be/wp-content/uploads/2018/10/2018-10-12_20.07.26.png)
 
