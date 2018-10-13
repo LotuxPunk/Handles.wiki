@@ -1,0 +1,44 @@
+# Welcome to the Handles wiki!
+
+***
+
+For this example we will take this situation :
+![](https://lejournaldejemeppe.be/wp-content/uploads/2018/10/2018-10-12_20.07.26.png)
+
+`m = peripheral.wrap("left")`
+
+Returns a table of functions, allowing you to call peripheral methods as if they were normal Lua functions. If no peripheral is connected, returns nil. ([http://computercraft.info/wiki/Peripheral.wrap](http://computercraft.info/wiki/Peripheral.wrap))
+
+## Get TARDIS Location
+
+`local x, y, z = m.getTardisPos()`
+
+Returns the 3 coordinate of your TARDIS Location (x, y, z)
+
+## Set TARDIS Destination
+
+`m.setTardisPos(x,y,z,dimensionID) -> m.setTardisPos(0,64,0,0) //To set the destination at 0,0 at the height 64 in OverWorld`
+
+## Start Flight
+
+`m.startFlight()`
+
+## Set the doors open/close
+
+`m.setDoors(boolean) -> m.setDoors(false) //to close the doors`
+
+## Get is in flight
+
+`local booleanValue = m.isInFlight()`
+
+Returns a boolean value depending if is in flight.
+
+## Get fuel level
+
+`local fuelLevel = m.getFuel()`
+
+Returns a double between 0 & 1 depending on the energy gauge
+
+## Set fueling mode
+
+`m.setFueling(boolean)`
