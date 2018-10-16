@@ -40,3 +40,12 @@ Returns a double between 0 & 1 depending on the energy gauge
 ## Set fueling mode
 
 `m.setFueling(boolean)`
+
+## Is doors openned ?
+`local booleanValue = m.isDoorsOpenned()`
+
+## Your TARDIS is able to fly ?
+`local booleanValue = m.canFly()`
+
+## Get the travel time (in seconds)
+`local timeInSecond = m.getTravelTime()`
