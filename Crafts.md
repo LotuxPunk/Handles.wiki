@@ -1,5 +1,3 @@
-# Crafts
-
 I may suggest you install this mod to know Handles' recipes : [Just Enough Items](https://minecraft.curseforge.com/projects/jei)
 
 ## TARDIS Interface for ComputerCraft
