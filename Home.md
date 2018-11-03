@@ -1,5 +1,7 @@
 # Welcome to the Handles wiki!
 
+## ComputerCraft
+
 For this example we will take this situation :
 ![](https://lejournaldejemeppe.be/wp-content/uploads/2018/10/2018-10-12_20.07.26.png)
 
@@ -7,45 +9,55 @@ For this example we will take this situation :
 
 Returns a table of functions, allowing you to call peripheral methods as if they were normal Lua functions. If no peripheral is connected, returns nil. ([http://computercraft.info/wiki/Peripheral.wrap](http://computercraft.info/wiki/Peripheral.wrap))
 
-## Get TARDIS Location
+## OpenComputers
+
+For this example we will take this situation :
+![](https://lejournaldejemeppe.be/wp-content/uploads/2018/11/2018-11-03_20.13.55.png)
+
+```component = require("component")
+m = component.tardisinterface```
+
+## Now you can do what ever you want !
+
+### Get TARDIS Location
 
 `local x, y, z = m.getTardisPos()`
 
 Returns the 3 coordinate of your TARDIS Location (x, y, z)
 
-## Set TARDIS Destination
+### Set TARDIS Destination
 
 `m.setTardisPos(x,y,z,dimensionID) -> m.setTardisPos(0,64,0,0) //To set the destination at 0,0 at the height 64 in OverWorld`
 
-## Start Flight
+### Start Flight
 
 `m.startFlight()`
 
-## Set the doors open/close
+### Set the doors open/close
 
 `m.setDoors(boolean) -> m.setDoors(false) //to close the doors`
 
-## Get is in flight
+### Get is in flight
 
 `local booleanValue = m.isInFlight()`
 
 Returns a boolean value depending if is in flight.
 
-## Get fuel level
+### Get fuel level
 
 `local fuelLevel = m.getFuel()`
 
 Returns a double between 0 & 1 depending on the energy gauge
 
-## Set fueling mode
+### Set fueling mode
 
 `m.setFueling(boolean)`
 
-## Is doors openned ?
+### Is doors openned ?
 `local booleanValue = m.isDoorsOpenned()`
 
-## Your TARDIS is able to fly ?
+### Your TARDIS is able to fly ?
 `local booleanValue = m.canFly()`
 
-## Get the travel time (in seconds)
+### Get the travel time (in seconds)
 `local timeInSecond = m.getTravelTime()`
