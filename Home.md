@@ -14,8 +14,10 @@ Returns a table of functions, allowing you to call peripheral methods as if they
 For this example we will take this situation :
 ![](https://lejournaldejemeppe.be/wp-content/uploads/2018/11/2018-11-03_20.13.55.png)
 
-```component = require("component")
-m = component.tardisinterface```
+```
+component = require("component")
+m = component.tardisinterface
+```
 
 ## Now you can do what ever you want !
 
