@@ -72,5 +72,17 @@ Returns a double between 0 & 1 depending on the energy gauge
 
 Beware, TARDIS can only save 15 waypoints (0 to 14).
 
+### Get TARDIS waypoints
+```local arrayOfWaypoint = m.getWaypoints()```
+
 ### Set a TARDIS waypoint
 ```local booleanValue = m.setWaypoint(waypointID,x,y,z,dimensionID)```
+
+### Get the health of a component
+```local doubleValue = m.getHealthComponent(componentID)```
+
+### Get the dimensions ID of the Minecraft save
+```local arrayOfInt = m.getDimensionsID()```
+
+### Get the dimension name
+```local stringValue = m.getDimensionName(dimensionID)```
