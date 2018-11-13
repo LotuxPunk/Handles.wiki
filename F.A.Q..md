@@ -3,4 +3,5 @@ You probably do a `io.read()` to get an information. So, in LUA when you do a `r
 
 ```
 local stringValue = io.read()
-local numberValue = tonumber()```
+local numberValue = tonumber()
+```
