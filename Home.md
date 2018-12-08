@@ -29,10 +29,11 @@ Returns the 3 coordinate of your TARDIS Location (x, y, z)
 
 ### Set TARDIS Destination
 
-`m.setTardisPos(x,y,z,dimensionID)`
+`m.setTardisPos(x,y,z,[dimensionID])`
 
 To set the destination at 0,0 at the height 64 in OverWorld
 `m.setTardisPos(0,64,0,0)`
+The `dimensionID` is optionnal since the 1.12.2-1.2.5.1
 
 ### Start Flight
 
