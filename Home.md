@@ -64,8 +64,8 @@ Returns a double between 0 & 1 depending on the energy gauge
 
 `m.setFueling(boolean)`
 
-### Is doors openned ?
-`local booleanValue = m.isDoorsOpenned()`
+### Is doors opened ?
+`local booleanValue = m.isDoorsOpened()`
 
 ### Your TARDIS is able to fly ?
 `local booleanValue = m.canFly()`
