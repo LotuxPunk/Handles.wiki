@@ -74,15 +74,12 @@ Returns a double between 0 & 1 depending on the energy gauge
 `local timeInSecond = m.getTravelTime()`
 
 ### Get a TARDIS waypoint
-```local x, y, z, dim = m.getWaypoint(waypointID)```
+```local x, y, z, dim, name = m.getWaypoint(waypointID)```
 
 Beware, TARDIS can only save 15 waypoints (0 to 14).
 
-### Get TARDIS waypoints
-```local arrayOfWaypoint = m.getWaypoints()```
-
 ### Set a TARDIS waypoint
-```local booleanValue = m.setWaypoint(waypointID,x,y,z,dimensionID)```
+```local booleanValue = m.setWaypoint(waypointID,x,y,z,dimensionID, name)```
 
 ### Get the health of a component
 ```local doubleValue = m.getHealthComponent(componentID)```
