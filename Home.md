@@ -74,18 +74,32 @@ Returns a double between 0 & 1 depending on the energy gauge
 `local timeInSecond = m.getTravelTime()`
 
 ### Get a TARDIS waypoint
-```local x, y, z, dim, name = m.getWaypoint(waypointID)```
+`local x, y, z, dim, name = m.getWaypoint(waypointID)```
 
 Beware, TARDIS can only save 15 waypoints (0 to 14).
 
 ### Set a TARDIS waypoint
-```local booleanValue = m.setWaypoint(waypointID,x,y,z,dimensionID, name)```
+```local booleanValue = m.setWaypoint(waypointID,x,y,z,dimensionID, name)`
 
 ### Get the health of a component
-```local doubleValue = m.getHealthComponent(componentID)```
+`local doubleValue = m.getHealthComponent(componentID)`
 
 ### Get the dimensions ID of the Minecraft save
-```local arrayOfInt = m.getDimensionsID()```
+`local arrayOfInt = m.getDimensionsID()`
 
 ### Get the dimension name
-```local stringValue = m.getDimensionName(dimensionID)```
+`local stringValue = m.getDimensionName(dimensionID)`
+
+### Set the target dimension
+`m.setDimensionPos(dimensionID)`
+
+### Set a relative destination
+`m.setRelativePos(x,y,z)`
+
+### Get the current dimension of the TARDIS
+`local dimensionID = m.getDimension()`
+
+### Get the target dimension
+`local dimensionID = m.getTargetDimension()`
+
+You can also get the target dimension ID with `getTardisDestination`.
