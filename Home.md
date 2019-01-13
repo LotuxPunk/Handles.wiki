@@ -103,3 +103,9 @@ Beware, TARDIS can only save 15 waypoints (0 to 14).
 `local dimensionID = m.getTargetDimension()`
 
 You can also get the target dimension ID with `getTardisDestination`.
+
+### Get the TARDIS hull
+`local doubleValue = m.getHull()`
+
+### Repair the hull of the TARDIS
+`m.setRepairing(boolean)`
