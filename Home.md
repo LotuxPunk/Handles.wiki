@@ -9,6 +9,8 @@ For this example we will take this situation :
 
 Returns a table of functions, allowing you to call peripheral methods as if they were normal Lua functions. If no peripheral is connected, returns nil. ([http://computercraft.info/wiki/Peripheral.wrap](http://computercraft.info/wiki/Peripheral.wrap))
 
+Here's a working example : https://gist.github.com/LotuxPunk/6a45b7076c05d1bb15c690a9c4a38623
+
 ## OpenComputers
 
 For this example we will take this situation :
