@@ -58,9 +58,9 @@ Returns a boolean value depending if is in flight.
 
 ### Get fuel level
 
-`local fuelLevel = m.getFuel()`
+`local artronUnits= m.getArtron()`
 
-Returns a double between 0 & 1 depending on the energy gauge
+Returns the Artron units
 
 ### Set fueling mode
 
@@ -83,7 +83,7 @@ Beware, TARDIS can only save 15 waypoints (0 to 14).
 ### Set a TARDIS waypoint
 `local booleanValue = m.setWaypoint(waypointID,x,y,z,dimensionID, name)`
 
-### Get the health of a component
+### Get the health of a system
 `local doubleValue = m.getHealthComponent(componentID)`
 
 ### Get the dimensions ID of the Minecraft save
@@ -106,8 +106,17 @@ Beware, TARDIS can only save 15 waypoints (0 to 14).
 
 You can also get the target dimension ID with `getTardisDestination`.
 
-### Get the TARDIS hull
-`local doubleValue = m.getHull()`
+### Get the Force Field status
+`local boolean = m.getField()`
 
-### Repair the hull of the TARDIS
-`m.setRepairing(boolean)`
+### Set the Force Field status
+`m.setField(boolean)`
+
+### Get the system name
+`local stringValue= m.getSystemName(componentID)`
+
+### Get Stealth mode status
+`local boolean = m.getStealth()`
+
+### Set Stealth mode status
+`m.setStealth(boolean)`
