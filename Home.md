@@ -120,3 +120,9 @@ You can also get the target dimension ID with `getTardisDestination`.
 
 ### Set Stealth mode status
 `m.setStealth(boolean)`
+
+### Set Stabilizers status
+`m.setStabilizers(boolean)`
+
+### Get Stabilizers status
+`local boolean = m.getStabilizers()`
