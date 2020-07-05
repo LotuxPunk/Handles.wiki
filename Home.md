@@ -13,3 +13,7 @@ The current active version is the **1.14.4** !
 [1.14.4 Crafts](https://github.com/LotuxPunk/Handles/wiki/1.14.4-Crafts)
 
 [1.12.2 Crafts](https://github.com/LotuxPunk/Handles/wiki/1.12.2-Crafts)
+
+## Configs
+
+[1.14.4 configuration files](https://github.com/LotuxPunk/Handles/wiki/1.14.4-configuration-files)
