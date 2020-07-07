@@ -2,4 +2,6 @@ To use the TARDIS Interface (the thing that allows you to control your TARDIS wi
 
 All this can be disabled in the config file
 
+In 1.14.4 you have the put the Aprioritron in the components panel of your TARDIS
+
 Craft [here](https://github.com/LotuxPunk/Handles/wiki/Crafts#aprioritrons-subsystem).
